@@ -25,7 +25,7 @@ This repository groups the experiments by their evidential role. It contains sou
 3. **HMBD** uses a predeclared set of 28 isolated-letter folders and an image-level train/development/test split. It is **not writer-disjoint**. The reported exact paired signed-rank result is statistically inconclusive (`p = 0.125`); describe the observed effect cautiously and do not claim statistical significance.
 4. **AHAWP-Regular18** is a separate 18-form writer-disjoint task. It is not a canonical 28-class task and must not be pooled with AHCD, HIJJA, HMBD, or the separate 65-form AHAWP task.
 
-## AHAWP-Regular18 status — read before reporting
+## AHAWP-Regular18 status 
 
 The AHAWP-Regular18 folder contains the five fold-specific training notebooks, a final aggregation notebook, and frozen manifests for the 18-form / 82-writer task. The predeclared design is **5 outer writer folds × 8 seeds = 40 fold-seed runs**.
 
