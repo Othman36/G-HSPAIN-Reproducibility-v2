@@ -82,10 +82,6 @@ For each run, retain the per-seed JSON/CSV files, predictions, stress-test summa
 python scripts/verify_checksums.py
 ```
 
-## Citation
-
-Please cite the associated G-HSPAIN manuscript and cite this software package using `CITATION.cff`. Replace the repository URL placeholder in `CITATION.cff` with the final public GitHub URL before publishing the repository.
-
 ## Scope of this release
 
 This is a reproducibility package for code, protocols, and manifests. It is not a guarantee that every experiment has been rerun from a clean environment, nor that all generated run outputs are already included. Check the status statements above and the individual notebook manifests before making claims about completion.
