@@ -1,0 +1,13 @@
+# Core dependencies used by the notebooks. For strict replication, record
+# the exact versions from the execution environment in environment-lock.txt.
+numpy
+pandas
+scipy
+scikit-learn
+matplotlib
+Pillow
+torch
+torchvision
+ipython
+jupyter
+ipykernel

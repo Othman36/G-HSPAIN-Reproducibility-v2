@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+title: "G-HSPAIN Reproducibility Package"
+message: "If you use this repository, please cite the accompanying G-HSPAIN manuscript."
+type: software
+license: MIT
+version: 1.0.0
+date-released: 2026-11-19
+authors:
+  - family-names: "Farhaoui"
+    given-names: "Othmane"
+repository-code: "https://github.com/REPLACE_WITH_YOUR_GITHUB_USERNAME/G-HSPAIN-Reproducibility"
+abstract: "Reproducibility package for G-HSPAIN, a protected selective intervention architecture for Arabic handwritten character recognition."
+keywords:
+  - Arabic handwritten character recognition
+  - photometric invariance
+  - selective intervention
+  - corruption robustness
+  - gated neural networks

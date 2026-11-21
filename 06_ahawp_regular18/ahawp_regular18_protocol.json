@@ -1,0 +1,30 @@
+{
+  "task_mode": "regular18",
+  "task": "18 isolated alphabet forms; variation=regular",
+  "n_images": 14740,
+  "n_writers": 82,
+  "n_classes": 18,
+  "outer_folds": 5,
+  "partitions": [
+    "train",
+    "validation",
+    "gate_holdout",
+    "test"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "gate_threshold": 0.5,
+  "preprocessing": "same as original AHAWP G-HSPAIN experiment: grayscale; aspect-ratio-preserving resize max side 56; centered 64x64 letterbox; border-median padding",
+  "architecture": "same frozen LaplacianNorm-CNN anchor + multiscale symmetric-second-difference proposal + harm-aware gate",
+  "training_config_source": "AHAWP 65-form fold notebooks supplied by user; unchanged",
+  "writer_disjoint": true,
+  "note": "Regular18 is a separate 18-class task. Do not merge metrics with AHAWP 65-form experiment or call it canonical 28 letters."
+}
