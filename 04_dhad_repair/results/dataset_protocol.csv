@@ -1,0 +1,2 @@
+dataset,classes,official_train,official_val,official_test,model_train,model_val,gate_holdout,test,split,split_seed,random_test_split,writer_disjoint_claimed,test_used_for_training,retrospective_not_external_confirmation,root
+DHAD,29,25545,10310,10333,25545,5155,5155,10333,official Dhad train/test; official val split 5...,42,False,False,False,True,/kaggle/working/Dhad/Dhad_Dataset

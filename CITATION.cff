@@ -3,8 +3,8 @@ title: "G-HSPAIN Reproducibility Package"
 message: "If you use this repository, please cite the accompanying G-HSPAIN manuscript."
 type: software
 license: MIT
-version: 1.0.0
-date-released: 2026-11-19
+version: 2.0.0
+date-released: 2026-12-13
 authors:
   - family-names: "Farhaoui"
     given-names: "Othmane"

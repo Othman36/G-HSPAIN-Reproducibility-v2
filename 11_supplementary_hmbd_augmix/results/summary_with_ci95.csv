@@ -1,0 +1,11 @@
+dataset,variant,metric,n_seeds,mean,ci95_low,ci95_high,sd
+HMBD,AugMix-LaplacianNorm-CNN,macro_f1,8,0.939639,0.933455,0.945823,0.007397
+HMBD,AugMix-LaplacianNorm-CNN,accuracy,8,0.93981,0.93373,0.94589,0.007272
+HMBD,AugMix-LaplacianNorm-CNN,nll,8,0.331064,0.257537,0.404591,0.087948
+HMBD,AugMix-LaplacianNorm-CNN,ece,8,0.149357,0.10537,0.193345,0.052616
+HMBD,AugMix-LaplacianNorm-CNN,mean_retention_auc,8,0.987417,0.984808,0.990025,0.00312
+HMBD,AugMix-LaplacianNorm-CNN,worst_family_retention_auc,8,0.941146,0.925856,0.956435,0.018288
+HMBD,AugMix-LaplacianNorm-CNN,worst_retention_at_max,8,0.832959,0.787313,0.878606,0.0546
+HMBD,AugMix-LaplacianNorm-CNN,mean_flip_auc,8,0.021452,0.019027,0.023876,0.0029
+HMBD,AugMix-LaplacianNorm-CNN,mean_js_auc,8,0.005113,0.00455,0.005676,0.000673
+HMBD,AugMix-LaplacianNorm-CNN,mean_p10_auc,8,0.971131,0.965456,0.976806,0.006788

@@ -1,0 +1,5 @@
+dataset,model,arithmetic_flops_mean,arithmetic_flops_sd,special_function_evaluations_mean,comparison_estimates_mean,unclassified_operator_calls_max
+AHCD,Anchor,430752880.0,0.0,0.0,101377.0,0
+AHCD,G-HSPAIN,441131627.0,0.0,29411.0,131497.0,0
+HIJJA,Anchor,430753233.0,0.0,0.0,101377.0,0
+HIJJA,G-HSPAIN,441132092.0,0.0,29417.0,131501.0,0

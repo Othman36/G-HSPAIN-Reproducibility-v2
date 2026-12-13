@@ -1,0 +1,3 @@
+variant,clean_macro_f1_mean,clean_macro_f1_std,mean_retention_auc,worst_family_retention_auc,worst_retention_at_max,mean_flip_auc,mean_js_auc,mean_p10_class_retention_auc
+HSPAIN-Static,0.915589,0.005963,0.967667,0.803986,0.487073,0.050479,0.021987,0.936267
+LaplacianNorm-CNN,0.905767,0.00808,0.994643,0.971846,0.883548,0.018703,0.003991,0.985307

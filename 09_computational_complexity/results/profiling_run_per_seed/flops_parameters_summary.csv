@@ -1,0 +1,5 @@
+dataset,model,parameters_mean,parameters_sd,supported_flops_mean,supported_flops_sd
+AHCD,Anchor,1052948.0,0.0,215527140.0,0.0
+AHCD,G-HSPAIN,1086876.0,0.0,220606744.0,0.0
+HIJJA,Anchor,1053125.0,0.0,215527316.0,0.0
+HIJJA,G-HSPAIN,1087102.0,0.0,220606968.0,0.0

@@ -1,0 +1,2 @@
+dataset,classes,selected_images,model_train,model_val,reserved_gate_holdout,image_level_test,split_seed,writer_disjoint,test_untouched,root
+HMBD,28,13529,8658,1082,1083,2706,42,False,True,/kaggle/working/HMBD-v1/Dataset

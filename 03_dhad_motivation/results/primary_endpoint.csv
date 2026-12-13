@@ -1,0 +1,2 @@
+endpoint,comparison,n_seeds,mean_delta,median_delta,wins,losses,ties,bootstrap95_lo,bootstrap95_hi,exact_signed_rank_statistic,p_two_sided_exact
+worst_family_retention_auc,HSPAIN-Static - LaplacianNorm-CNN,8,-0.167861,-0.155577,0,8,0,-0.209705,-0.131545,36.0,0.007812

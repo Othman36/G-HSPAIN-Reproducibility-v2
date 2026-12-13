@@ -1,0 +1,39 @@
+{
+  "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+  "dataset": "AHCD",
+  "shard_id": 2,
+  "num_shards": 2,
+  "seeds": [
+    999,
+    314,
+    777,
+    2024
+  ],
+  "all_seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "variants": [
+    "LaplacianNorm-CNN",
+    "HSPAIN-Static",
+    "G-HSPAIN"
+  ],
+  "gate_tau": 0.5,
+  "architecture_frozen_after_pilot": true,
+  "pilot_datasets": [
+    "AHCD",
+    "HIJJA"
+  ],
+  "gate_training": "held-out 10% of original training data; clean + mild noise/translation only",
+  "gate_split": "rare-class-safe deterministic train/calibration split; calibration diagnostic only",
+  "test_used_for_training": false,
+  "imports_pilot_checkpoints": false,
+  "force_rerun": false,
+  "interpretation": "expanded frozen 8-seed evaluation; not untouched external confirmation because AHCD/HIJJA informed architecture selection"
+}

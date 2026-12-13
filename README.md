@@ -6,17 +6,28 @@ This repository groups the experiments by their evidential role. It contains sou
 
 ## Repository map
 
-| Directory | Contents | Evidential role |
-|---|---|---|
-| `01_development/` | AHCD and HIJJA pilot notebooks (3 seeds) | Development / exploratory |
-| `02_final_ahcd_hijja/` | Eight-seed shards and merge/statistics notebook | Expanded development-informed evaluation |
-| `03_dhad_motivation/` | HSPAIN-Static vs. Laplacian replication on Dhad | Retrospective motivation / diagnostic context |
-| `04_dhad_repair/` | G-HSPAIN Dhad retrospective repair experiment (8 seeds) | Retrospective repair evidence |
-| `05_hmbd_external/` | HMBD isolated-letter external evaluation (8 seeds) | Held-out image-level external evaluation |
-| `06_ahawp_regular18/` | Five outer-fold notebooks, aggregation notebook, protocol and writer manifests | Separate exploratory writer-disjoint task |
-| `docs/` | Experiment map, reproducibility notes and SHA-256 manifest | Documentation / integrity |
-| `LICENSE` | Repository software license | Code licensing |
-| `CITATION.cff` | Citation metadata | Software citation |
+| Directory | Contents | Evidential role | Manuscript |
+|---|---|---|---|
+| `01_development/` | AHCD and HIJJA pilot notebooks (3 seeds) | Development / exploratory | Section 4.1 |
+| `02_final_ahcd_hijja/` | Eight-seed shards, merge/statistics notebook, merged and per-shard result exports, figures | Expanded development-informed evaluation | Tables IV, VI–VIII, X, XIV, XV; Section 5.9 |
+| `03_dhad_motivation/` | HSPAIN-Static vs. Laplacian replication on Dhad, with result tables | Retrospective motivation / diagnostic context | Table XVI; Section 5.7 |
+| `04_dhad_repair/` | G-HSPAIN Dhad retrospective repair experiment (8 seeds), with result tables | Retrospective repair evidence | Tables VI–VIII, X, XVI |
+| `05_hmbd_external/` | HMBD isolated-letter external evaluation (8 seeds), with result tables | Held-out image-level external evaluation | Tables VI–VIII, X; Section 5.8 |
+| `06_ahawp_regular18/` | Five outer-fold notebooks, aggregation notebook, protocol and writer manifests | Separate exploratory writer-disjoint task | Not reported as complete |
+| `07_comparative_baselines/` | Six additional baselines on AHCD and HIJJA (8 seeds), seed-level results | Descriptive clean-performance reference | Table IX; Section 5.2 |
+| `08_gate_sensitivity/` | Gate weight/threshold sensitivity, full validation grid, frozen test results | Validation-only sensitivity analysis | Table XIII; Figures 4–7; Section 5.4 |
+| `09_computational_complexity/` | Parameter, FLOP and latency profiling | Deployment cost | Table XVII; Section 6.9 |
+| `10_corrupted_input_gate/` | Beneficial/harmful interventions under corrupted inputs, raw per-seed exports | Descriptive gate diagnostics | Tables XI, XII; Section 5.3 |
+| `11_supplementary_hmbd_augmix/` | Matched AugMix-LaplacianNorm-CNN baseline on HMBD (8 seeds) | Supplementary comparator, not reported in the manuscript | — |
+| `docs/` | Experiment map, status, manuscript map, known discrepancies, checksums | Documentation / integrity | — |
+| `LICENSE` | Repository software license | Code licensing | — |
+| `CITATION.cff` | Citation metadata | Software citation | — |
+
+A table-by-table and figure-by-figure map is in `docs/MANUSCRIPT_MAP.md`. Open issues between the repository and the manuscript are listed in `docs/KNOWN_DISCREPANCIES.md`.
+
+## Checkpoints
+
+Trained checkpoints are not stored in Git. They are attached to the GitHub release as the archives listed in `docs/RELEASE_ASSETS_SHA256.csv`; every individual checkpoint is listed with its SHA-256 in `docs/CHECKPOINTS_SHA256.csv` (64 for the main evaluation, 48 for gate sensitivity, 48 for the corrupted-input analysis, 96 baseline Keras models).
 
 ## Important scientific distinctions
 
@@ -58,11 +69,11 @@ Attach or download each dataset from its original provider. Do not assume that t
 
 ### 3. Run the experiments
 
-Run notebooks in the order indicated by `docs/EXPERIMENT_MAP.md`. For AHCD/HIJJA, run the relevant shards and then the merge/statistics notebook. For Dhad and HMBD, follow the notebook's frozen protocol and preserve the saved outputs. For AHAWP-Regular18, run one notebook per outer fold and then the final aggregation notebook.
+Run notebooks in the order indicated by `docs/EXPERIMENT_MAP.md`. The analyses in folders 07–10 respond to the R2 editorial comments and load trained checkpoints where noted. For AHCD/HIJJA, run the relevant shards and then the merge/statistics notebook. For Dhad and HMBD, follow the notebook's frozen protocol and preserve the saved outputs. For AHAWP-Regular18, run one notebook per outer fold and then the final aggregation notebook.
 
 ### 4. Preserve outputs
 
-For each run, retain the per-seed JSON/CSV files, predictions, stress-test summaries, checkpoints needed for recovery, and generated manifests. Do not retain only aggregate means. The current repository contains the experiment notebooks and protocol files; generated result archives from every run are not all bundled here.
+For each run, retain the per-seed JSON/CSV files, predictions, stress-test summaries, checkpoints needed for recovery, and generated manifests. Do not retain only aggregate means. Each experiment folder now includes a `results/` directory with the seed-level exports or, where only notebook outputs were available, tables exported from the saved outputs (marked `*_displayed_columns.csv` when pandas truncated wide tables).
 
 ## Statistical reporting safeguards
 
@@ -72,6 +83,7 @@ For each run, retain the per-seed JSON/CSV files, predictions, stress-test summa
 - Do not claim statistical significance for HMBD (`p = 0.125`).
 - Do not claim writer-disjoint generalization from HMBD.
 - Keep retrospective Dhad evidence distinct from held-out HMBD evidence.
+- Do not present the comparative baselines (folder 07) or the AugMix HMBD baseline (folder 11) as paired comparisons with G-HSPAIN: their protocol equivalence is not verified.
 - Do not report AHAWP-Regular18 as complete until the final analysis notebook confirms all 40 fold-seed runs and the required out-of-fold writer coverage.
 
 ## Integrity verification

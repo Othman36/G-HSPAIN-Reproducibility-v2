@@ -1,0 +1,16 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+.DS_Store
+data/
+checkpoints/
+outputs/
+*.pt
+*.pth
+*.ckpt
+*.h5
+*.keras
+*.npz
+*.zip
+kaggle.json
+.env

@@ -1,0 +1,2 @@
+dataset,variant,n_seeds,clean_macro_f1_mean,clean_macro_f1_sd,mean_retention_auc,worst_family_retention_auc,worst_retention_at_max,mean_flip_auc,mean_js_auc,mean_p10_auc
+HMBD,AugMix-LaplacianNorm-CNN,8,0.939639,0.007397,0.987417,0.941146,0.832959,0.021452,0.005113,0.971131

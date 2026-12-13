@@ -1,0 +1,45 @@
+{
+  "dataset": "AHCD",
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "benefit_weights": [
+    2.0,
+    4.0,
+    8.0
+  ],
+  "harm_weights": [
+    4.0,
+    8.0,
+    16.0
+  ],
+  "neutral_weights": [
+    0.125,
+    0.25,
+    0.5
+  ],
+  "thresholds": [
+    0.3,
+    0.4,
+    0.45,
+    0.5,
+    0.55,
+    0.6,
+    0.7
+  ],
+  "gate_fit_fraction_of_gate_holdout": 0.7,
+  "gate_split_seed": 260411,
+  "gate_training_epochs": 250,
+  "selection_rule": "maximize validation net correction rate; then benefit precision; then lower intervention rate; then proximity to reference configuration",
+  "max_validation_intervention_rate": 0.5,
+  "held_out_test_used_for_selection": false,
+  "test_evaluation": "performed only after configuration frozen per seed",
+  "note": "Run separately for AHCD and HIJJA. Do not retune based on frozen test results."
+}

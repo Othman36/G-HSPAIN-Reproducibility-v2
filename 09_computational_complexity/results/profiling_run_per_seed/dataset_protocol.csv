@@ -1,0 +1,3 @@
+dataset,classes,train_images,validation_images,gate_holdout_images,test_images,root
+AHCD,28,10752,1344,1344,3360,/kaggle/input/datasets/mloey1/ahcd1
+HIJJA,29,30346,3793,3794,9501,/kaggle/input/datasets/mohamedgreshamahdi/hijja-dataset

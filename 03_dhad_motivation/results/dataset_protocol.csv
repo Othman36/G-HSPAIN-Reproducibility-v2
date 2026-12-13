@@ -1,0 +1,2 @@
+dataset,classes,train,val,test,split,random_split,writer_disjoint_claimed,root
+DHAD,29,25545,10310,10333,official Dhad train/val/test,False,False,/kaggle/working/Dhad/Dhad_Dataset

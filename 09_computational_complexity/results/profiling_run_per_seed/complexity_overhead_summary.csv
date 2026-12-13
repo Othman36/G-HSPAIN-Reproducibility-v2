@@ -1,0 +1,3 @@
+dataset,parameter_overhead_mean_pct,parameter_overhead_sd_pct,supported_flops_overhead_mean_pct,supported_flops_overhead_sd_pct
+AHCD,3.222191409262365,0.0,2.3568280078323234,0.0
+HIJJA,3.226302670623138,0.0,2.356848354201202,0.0

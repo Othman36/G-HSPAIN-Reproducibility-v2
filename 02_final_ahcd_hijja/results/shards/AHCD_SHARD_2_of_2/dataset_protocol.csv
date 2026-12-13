@@ -1,0 +1,2 @@
+dataset,classes,model_train,model_val,gate_holdout,test,split_seed,test_untouched,root
+AHCD,28,10752,1344,1344,3360,42,True,/kaggle/input/datasets/mloey1/ahcd1

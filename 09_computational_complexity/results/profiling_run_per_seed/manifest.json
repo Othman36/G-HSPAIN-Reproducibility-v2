@@ -1,0 +1,40 @@
+{
+  "purpose": "BJML editor Comment 5 computational complexity",
+  "datasets": [
+    "AHCD",
+    "HIJJA"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "models": [
+    "Anchor",
+    "G-HSPAIN"
+  ],
+  "batch_sizes_requested": [
+    1,
+    128
+  ],
+  "input_shape": [
+    1,
+    1,
+    32,
+    32
+  ],
+  "warmup_iterations": 50,
+  "timed_iterations": 300,
+  "device": "cuda",
+  "gpu_name": "Tesla T4",
+  "trained_checkpoints_used": true,
+  "retraining_performed": false,
+  "flops_method": "fvcore supported-operator count plus custom TorchDispatchMode arithmetic-FLOP audit; special functions and comparisons reported separately",
+  "latency_method": "torch inference_mode with synchronization around timed calls",
+  "warning": "Do not report fvcore supported-operator FLOPs as complete total FLOPs when unsupported operators are present."
+}

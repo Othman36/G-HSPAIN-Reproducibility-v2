@@ -1,0 +1,5 @@
+variant,width,params,pct_delta_vs_reference
+LaplacianNorm-CNN,88.0,1052948,0.0
+HSPAIN-Static,88.0,1055511,0.243412
+G-HSPAIN total,88.0,1086876,3.222191
+G-HSPAIN added proposal+gate,,33928,3.222191

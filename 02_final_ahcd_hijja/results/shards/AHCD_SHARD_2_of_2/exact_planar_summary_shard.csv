@@ -1,0 +1,4 @@
+variant,max_prediction_flip_rate,max_prob_dev,max_gate_decision_flip_rate
+G-HSPAIN,0.0,7.569789886474609e-06,0.0
+HSPAIN-Static,0.0,7.987022399902344e-06,0.0
+LaplacianNorm-CNN,0.0,7.569789886474609e-06,0.0

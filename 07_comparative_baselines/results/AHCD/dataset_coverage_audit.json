@@ -1,0 +1,10 @@
+{
+  "requested_datasets": [
+    "AHCD"
+  ],
+  "loaded_datasets": [
+    "AHCD"
+  ],
+  "missing_datasets": [],
+  "four_dataset_complete": true
+}

@@ -1,0 +1,2 @@
+dataset,seeds,mean_intervention_rate,beneficial_corrections,harmful_interventions,net_corrections,possible_benefits,benefit_to_harm_ratio,mean_gate_score_test
+HMBD-ISOLATED-28,8,0.009143,52,21,31,297,2.47619,0.058399

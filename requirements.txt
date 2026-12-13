@@ -11,3 +11,6 @@ torchvision
 ipython
 jupyter
 ipykernel
+fvcore
+# Baseline notebooks in 07_comparative_baselines use TensorFlow/Keras:
+# tensorflow

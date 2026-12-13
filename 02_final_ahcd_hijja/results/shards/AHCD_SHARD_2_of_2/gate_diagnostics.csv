@@ -1,0 +1,5 @@
+dataset,seed,split,gate_examples,benefit_examples,nonbenefit_examples,gate_split_mode,gate_train_examples,gate_cal_examples,gate_train_benefit_examples,gate_cal_benefit_examples,intervention_rate_on_gate_examples,benefit_capture_rate,mean_gate_score_benefit,mean_gate_score_nonbenefit,tau,epochs_ran,best_weighted_cal_loss,intervention_rate,beneficial_corrections,harmful_interventions,net_corrections,possible_benefits,mean_gate_score_test
+AHCD,999,test_clean,5376,3,5373,stratified,4301,1075,2,1,0.0,0.0,0.03931892290711403,0.007126851938664913,0.5,250,0.015206671319901943,0.0,0,0,0,3,0.009924350306391716
+AHCD,314,test_clean,5376,63,5313,stratified,4301,1075,50,13,0.009486607142857142,0.047619047619047616,0.4202103614807129,0.061999548226594925,0.5,250,0.06582920998334885,0.004166666666666667,2,2,0,42,0.05583733320236206
+AHCD,777,test_clean,5376,20,5356,stratified,4301,1075,16,4,0.0,0.0,0.14116069674491882,0.03557322174310684,0.5,250,0.04037121683359146,0.0,0,0,0,12,0.040902573615312576
+AHCD,2024,test_clean,5376,88,5288,stratified,4301,1075,70,18,0.0,0.0,0.30649101734161377,0.1108357310295105,0.5,250,0.1233316957950592,0.0,0,0,0,62,0.09455970674753189

@@ -1,0 +1,31 @@
+{
+  "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+  "datasets": [
+    "AHCD",
+    "HIJJA"
+  ],
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "variants": [
+    "LaplacianNorm-CNN",
+    "HSPAIN-Static",
+    "G-HSPAIN"
+  ],
+  "architecture_frozen_after_3seed_pilot": true,
+  "pilot_datasets": [
+    "AHCD",
+    "HIJJA"
+  ],
+  "inference_gate_threshold": 0.5,
+  "statistics_status": "descriptive expanded evaluation because architecture was selected using AHCD/HIJJA pilot seeds",
+  "independent_external_confirmation": false,
+  "next_required_step": "evaluate frozen architecture on a new untouched fourth dataset"
+}
