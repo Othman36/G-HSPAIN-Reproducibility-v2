@@ -57,6 +57,4 @@ The four original frozen AHCD/HIJJA shard outputs were recovered, and the 48 cle
 
 HMBD remains statistically inconclusive at the unchanged two-sided exact signed-rank p=0.125. The historical executed notebooks and displayed tables are included; they are not substitutes for the unavailable original seed-level endpoint and result archives. Dhad remains retrospective. The historical partition exporter notebooks reconstruct deterministic partitions when given the exact original dataset snapshots; they do not train. Match the snapshots before claiming exact historical partition reproducibility.
 
-## Stable public version
 
-See `editorial/PUBLISH_RELEASE.md`. This archive is a checksum-frozen local release candidate. The intended repository is https://github.com/Othman36/G-HSPAIN-Reproducibility-v2 ; availability of that repository and reviewer access are not asserted. The full R3 result archives, original analysis archives and historical gaps must be resolved and checked before creating the final stable public `v3.0.0` tag. Check dataset provider terms before redistributing manifests or assets.
