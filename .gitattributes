@@ -1,0 +1,2 @@
+# The checksum manifests cover exact file bytes. Disable automatic CRLF/LF conversion.
+* -text

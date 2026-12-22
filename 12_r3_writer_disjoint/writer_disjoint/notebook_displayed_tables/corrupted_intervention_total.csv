@@ -1,0 +1,2 @@
+n_examples,accepted,beneficial_corrections,harmful_interventions,neutral_accepted,net_corrections,possible_benefits,changed_prediction,acceptance_rate,beneficial_fraction_accepted,harmful_fraction_accepted,benefit_capture_rate
+6131840,46512,12337,3812,30363,8525,61273,22423,0.007585,0.265243,0.081957,0.201345

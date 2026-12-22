@@ -1,0 +1,9 @@
+Unnamed: 0,family,comparison,mean_retention_auc_delta,median_delta,wins,losses,ties,p_two_sided_exact_descriptive
+0,clipped_planar,G-HSPAIN - same-checkpoint Laplacian,5.2e-05,0.0,3,1,4,0.875
+1,gamma_bright,G-HSPAIN - same-checkpoint Laplacian,0.000146,0.0,3,1,4,0.25
+2,gamma_dark,G-HSPAIN - same-checkpoint Laplacian,0.000199,0.0,2,2,4,0.875
+3,multiplicative_field,G-HSPAIN - same-checkpoint Laplacian,0.000148,2.6e-05,4,0,4,0.125
+4,noise,G-HSPAIN - same-checkpoint Laplacian,0.002683,0.0,3,1,4,0.25
+5,piecewise_planar,G-HSPAIN - same-checkpoint Laplacian,0.000153,0.0,3,1,4,0.25
+6,quadratic_field,G-HSPAIN - same-checkpoint Laplacian,0.000186,0.000119,4,0,4,0.125
+7,vignette,G-HSPAIN - same-checkpoint Laplacian,0.000586,8.2e-05,4,0,4,0.125

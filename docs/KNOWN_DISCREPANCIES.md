@@ -42,3 +42,9 @@ worst-family Retention-AUC 0.94115, above G-HSPAIN (0.93777 and 0.90724). The ma
 - HMBD primary test: Δ = 0.013348, bootstrap 95 % CI [0.002158, 0.027582], 4/1/3, exact p = 0.125; gate 0.914 %, 52 beneficial, 21 harmful.
 - Tables XI–XII (recomputed from raw exports) and Table XIII (frozen test per seed).
 - The four shard outputs reproduce the merged seed-level endpoints (maximum difference 3 × 10⁻¹⁶).
+
+## R3 follow-up (against the prepared R3 source)
+
+The previously identified baseline table values and profiling values have been updated in the supplied R3 manuscript source to the executed data; its Standard CNN and other baseline rows use the source values above, and measured latency overheads are 309.08% / 33.33% (AHCD) and 306.97% / 32.75% (HIJJA). The historical R2 discrepancies are kept for traceability, not presented as new R3 mismatches. The R3 Dhad text acknowledges possible reuse of four anchors; the original run manifests remain needed to verify exact reuse. HMBD AugMix is retained as a supplementary comparator and is not represented as a protocol-equivalent paired confirmatory comparison.
+
+For the completed revised Regular18 evaluation, see folder 12 and its missing-artifact inventory. The original fold archives and full raw replay, HMBD/Dhad raw archives, exact historical split exports, and verified publication are outstanding.

@@ -1,0 +1,11 @@
+{
+  "status": "PASS",
+  "images_verified": 14740,
+  "writers": 82,
+  "classes": 18,
+  "identical_file_hash_duplicates": 0,
+  "outer_folds": 5,
+  "writer_overlap_within_fold": 0,
+  "every_writer_tested_once": true,
+  "all_partitions_cover_all_classes": true
+}

@@ -1,0 +1,4 @@
+Unnamed: 0,variant,width,params,pct_delta_vs_reference
+0,LaplacianNorm-CNN / shared G-HSPAIN anchor,88.0,1053125,-0.455883
+1,G-HSPAIN added proposal+gate,,33977,3.211595
+2,G-HSPAIN total parameters,88.0,1087102,2.755712

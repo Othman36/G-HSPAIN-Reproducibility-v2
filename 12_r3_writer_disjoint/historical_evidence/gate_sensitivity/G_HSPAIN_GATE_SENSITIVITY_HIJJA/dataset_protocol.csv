@@ -1,0 +1,2 @@
+dataset,classes,model_train,model_val,gate_holdout,test,split_seed,test_untouched,root
+HIJJA,29,30346,3793,3794,9501,42,True,/kaggle/input/datasets/mohamedgreshamahdi/hijja-dataset

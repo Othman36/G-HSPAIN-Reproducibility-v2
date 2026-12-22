@@ -1,0 +1,5 @@
+Unnamed: 0,variant,input_kind,max_dev,tolerance,pass
+0,LaplacianNorm-CNN,random,7.152557e-07,0.0001,True
+1,LaplacianNorm-CNN,sparse_glyph,2.384186e-06,0.0001,True
+2,HSPAIN-Static,random,3.920868e-07,2e-05,True
+3,HSPAIN-Static,sparse_glyph,6.891787e-07,2e-05,True

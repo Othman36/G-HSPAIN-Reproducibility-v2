@@ -1,0 +1,157 @@
+[
+  {
+    "file": "07_executed.ipynb",
+    "sha256": "29ed2839b0c385c587d2aaf369797f23c8c8fc3a28c5e04d240fa1d853245a54",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 385939086
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 386009745
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 386009767
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 386092219
+        },
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 386110259
+        }
+      ],
+      "isInternetEnabled": false,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "08_executed.ipynb",
+    "sha256": "51238ca10322d72799b606b2ecd8aa55ab9a20e8f6b9a213fea52285221f852a",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "kernelVersion",
+          "sourceId": 386153131
+        }
+      ],
+      "isInternetEnabled": false,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "ahawp-regular18-revised-writer-disjoint-fold-2.ipynb",
+    "sha256": "3747d4ac194124b18fb7681b10df566521b5567e7bc5e0d2e945ad27b776cb25",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684094
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684045
+        }
+      ],
+      "isInternetEnabled": true,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "ahawp-regular18-revised-writer-disjoint-fold-3.ipynb",
+    "sha256": "1372a7a51947b2d50a542251b0b5e5de9e2a397752df55b5fa9f83bc37d9d8bf",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684094
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684045
+        }
+      ],
+      "isInternetEnabled": true,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "ahawp-regular18-revised-writer-disjoint-fold-4 (1).ipynb",
+    "sha256": "191e4a126d0945e02608ee441dc7058243ae2d1ccf697d0caa56c15bb9da438c",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684045
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684094
+        }
+      ],
+      "isInternetEnabled": true,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "ahawp-regular18-revised-writer-disjoint-fold-5 (1).ipynb",
+    "sha256": "ddc8054a728ef5592de51938c2925af6fc5fa4b521944e81892683bd6c31e3af",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684045
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684094
+        }
+      ],
+      "isInternetEnabled": true,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  },
+  {
+    "file": "ahawp-regular18-revised-writer-fold-1 (1).ipynb",
+    "sha256": "7a139d47a71c1ab9117e91078ac6435b9baa5077c6695cb27563f8b59f575e9f",
+    "kaggle": {
+      "accelerator": "none",
+      "dataSources": [
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684045
+        },
+        {
+          "sourceType": "datasetVersion",
+          "sourceId": 24684094
+        }
+      ],
+      "isInternetEnabled": true,
+      "language": "python",
+      "sourceType": "notebook",
+      "isGpuEnabled": false
+    }
+  }
+]

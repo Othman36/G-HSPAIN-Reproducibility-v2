@@ -1,0 +1,5 @@
+Unnamed: 0_level_0,images,min_per_class,max_per_class
+split,Unnamed: 1_level_1,Unnamed: 2_level_1,Unnamed: 3_level_1
+test,10333,175,575
+train,25545,523,1308
+val,10310,174,573

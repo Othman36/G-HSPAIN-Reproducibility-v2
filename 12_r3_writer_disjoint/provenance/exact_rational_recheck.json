@@ -1,0 +1,5 @@
+{
+  "exact_rational_cases": 6,
+  "status": "PASS",
+  "scope": "algebraic stencil and scale ratios including exact-zero cases; not floating-point model execution"
+}

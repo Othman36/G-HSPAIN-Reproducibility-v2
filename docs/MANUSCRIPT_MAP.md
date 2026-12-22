@@ -32,3 +32,13 @@ Numbering follows the R2 manuscript. All values listed as "verified" were recomp
 | 9 | `02_final_ahcd_hijja/figures/*_retention.png` | Source curves included |
 | 10 | Plots saved in `03_dhad_motivation/` and `04_dhad_repair/` notebooks | Composed figure file not included |
 | 11 | Plots saved in the `05_hmbd_external/` notebook | Composed figure file not included |
+
+## R3 additions (R2 numbering above retained as history)
+
+- Writer-disjoint protocol, completed Regular18 evaluation and reproducibility: `12_r3_writer_disjoint/writer_disjoint/frozen_protocol/`, `writer_disjoint/executed/` and `writer_disjoint/notebook_displayed_tables/` under folder 12.
+- Corrupted-input intervention analysis: historical `10_corrupted_input_gate/` plus R3 family/severity and total tables in folder 12.
+- HMBD unchanged primary comparison: `05_hmbd_external/results/primary_external_test.csv`; independent decision check under folder 12.
+- Invariance implementation mapping, source-level verification and exact rational test: folder 12 `historical_evidence/provenance/` and `provenance/`.
+- R3 baseline/complexity changes: use the executed historical raw data from folders 07 and 09, not the old manuscript summaries.
+
+The table numbering above describes R2 only; no revised table number is assigned without checking the final compiled R3 manuscript.

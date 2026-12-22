@@ -1,0 +1,3 @@
+dataset,worst_family_ge_laplacian,mean_retention_within_0p20pp,clean_f1_within_0p20pp,clean_benefit_gt_harm,exact_prediction_flips_zero,exact_gate_flips_zero,worst_family_gt_static,beneficial_corrections,harmful_interventions,delta_clean_f1,delta_mean_retention_auc,delta_worst_family_auc,delta_worst_family_vs_static,DATASET_8SEED_FROZEN_CRITERIA_PASS
+AHCD,True,True,True,True,True,True,True,79,19,0.002129310800453754,0.0012945237921437869,0.005693901060435991,0.010973000396942378,True
+HIJJA,True,True,True,True,True,True,False,272,73,0.0025200495210107032,0.0019130646469931456,0.010662854238539077,-0.0040904736469054015,False

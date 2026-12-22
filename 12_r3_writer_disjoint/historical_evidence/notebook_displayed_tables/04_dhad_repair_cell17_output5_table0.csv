@@ -1,0 +1,2 @@
+Unnamed: 0,dataset,seeds,mean_intervention_rate,beneficial_corrections,harmful_interventions,net_corrections,possible_benefits,benefit_to_harm_ratio,mean_gate_score_test
+0,DHAD,8,0.010464,245,110,135,1273,2.227273,0.06291

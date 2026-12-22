@@ -1,0 +1,8 @@
+Unnamed: 0,comparison,endpoint,preferred_direction,mean_delta,median_delta,wins_positive,losses_negative,ties,bootstrap95_lo,bootstrap95_hi,p_two_sided_exact_descriptive,n_nonzero
+0,G-HSPAIN - same-checkpoint Laplacian,clean_macro_f1,higher,0.00167,0.0,3,1,4,3.6e-05,0.004308,0.25,4
+1,G-HSPAIN - same-checkpoint Laplacian,mean_retention_auc,higher,0.000519,3.2e-05,4,0,4,0.000117,0.001071,0.125,4
+2,G-HSPAIN - same-checkpoint Laplacian,worst_family_retention_auc,higher,0.002901,8.2e-05,4,0,4,0.000534,0.006295,0.125,4
+3,G-HSPAIN - same-checkpoint Laplacian,worst_retention_at_max,higher,0.007439,0.0,3,1,4,0.000729,0.017322,0.25,4
+4,G-HSPAIN - same-checkpoint Laplacian,mean_flip_auc,lower,4e-05,0.0,2,2,4,-0.000231,0.000323,0.875,4
+5,G-HSPAIN - same-checkpoint Laplacian,mean_js_auc,lower,0.000125,4.9e-05,4,0,4,2.1e-05,0.000268,0.125,4
+6,G-HSPAIN - same-checkpoint Laplacian,mean_p10_auc,higher,0.001055,0.000389,4,0,4,0.000223,0.00205,0.125,4

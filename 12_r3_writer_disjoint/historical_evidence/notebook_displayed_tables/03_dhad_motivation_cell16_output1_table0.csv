@@ -1,0 +1,3 @@
+Unnamed: 0,dataset,variant,n_samples,frontend_max_dev,tolerance,pass
+0,DHAD,LaplacianNorm-CNN,256,1e-05,0.0001,True
+1,DHAD,HSPAIN-Static,256,3e-06,2e-05,True

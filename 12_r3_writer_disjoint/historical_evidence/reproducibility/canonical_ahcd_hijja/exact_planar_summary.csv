@@ -1,0 +1,7 @@
+dataset,variant,max_prediction_flip_rate,max_prob_dev,max_gate_decision_flip_rate,max_gate_score_dev,prob_within_1e4,gate_score_within_2e4
+AHCD,G-HSPAIN,0.0,7.569789886474609e-06,0.0,1.0818243026733398e-05,True,True
+AHCD,HSPAIN-Static,0.0,7.987022399902344e-06,0.0,,True,True
+AHCD,LaplacianNorm-CNN,0.0,7.569789886474609e-06,0.0,,True,True
+HIJJA,G-HSPAIN,0.0,1.7940998077392578e-05,0.0,1.4573335647583008e-05,True,True
+HIJJA,HSPAIN-Static,0.0,1.5437602996826172e-05,0.0,,True,True
+HIJJA,LaplacianNorm-CNN,0.0,1.7940998077392578e-05,0.0,,True,True

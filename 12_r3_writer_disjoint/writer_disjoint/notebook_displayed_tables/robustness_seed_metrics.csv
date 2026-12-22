@@ -1,0 +1,25 @@
+seed,variant,mean_auc,worst_auc
+7,G-HSPAIN,0.978698,0.895324
+7,LaplacianNorm-CNN,0.978047,0.893792
+7,Ungated residual proposal,0.978873,0.897423
+42,G-HSPAIN,0.983073,0.927707
+42,LaplacianNorm-CNN,0.982617,0.926797
+42,Ungated residual proposal,0.983796,0.93068
+123,G-HSPAIN,0.969594,0.839974
+123,LaplacianNorm-CNN,0.969601,0.8402
+123,Ungated residual proposal,0.972143,0.846107
+314,G-HSPAIN,0.976822,0.882988
+314,LaplacianNorm-CNN,0.974705,0.878932
+314,Ungated residual proposal,0.977567,0.887131
+777,G-HSPAIN,0.974622,0.875506
+777,LaplacianNorm-CNN,0.973482,0.868324
+777,Ungated residual proposal,0.97688,0.883314
+999,G-HSPAIN,0.981302,0.914255
+999,LaplacianNorm-CNN,0.979575,0.90447
+999,Ungated residual proposal,0.982256,0.915155
+2024,G-HSPAIN,0.974596,0.868343
+2024,LaplacianNorm-CNN,0.974594,0.86833
+2024,Ungated residual proposal,0.976514,0.875677
+2026,G-HSPAIN,0.973262,0.866387
+2026,LaplacianNorm-CNN,0.973206,0.866246
+2026,Ungated residual proposal,0.976217,0.877797

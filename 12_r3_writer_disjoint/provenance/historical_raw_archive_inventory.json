@@ -1,0 +1,218 @@
+[
+  {
+    "archive": "G_HSPAIN_FINAL_AHCD_SHARD_1_of_2 (1).zip",
+    "sha256": "a4c39d8740515555a3156a54a501bfe97813e6f0b44bbbcc153ce1568d4c8057",
+    "archive_bytes": 32643414,
+    "dataset": "AHCD",
+    "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+    "seeds": [
+      42,
+      123,
+      2026,
+      7
+    ],
+    "clean_rows": 12,
+    "stress_rows": 1008,
+    "checkpoint_files": 16,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "G_HSPAIN_FINAL_AHCD_SHARD_2_of_2 (1).zip",
+    "sha256": "fdc88c0b9eba480719fb96f3b88f1916ac5d0d384e6c33d37fdebab7bd1cf78b",
+    "archive_bytes": 32652591,
+    "dataset": "AHCD",
+    "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+    "seeds": [
+      999,
+      314,
+      777,
+      2024
+    ],
+    "clean_rows": 12,
+    "stress_rows": 1008,
+    "checkpoint_files": 16,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "G_HSPAIN_FINAL_HIJJA_SHARD_1_of_2 (1).zip",
+    "sha256": "b5529ea267fa54dbd75a71ef2a485a6966c04ef02c53809375e1a6f41189f9b3",
+    "archive_bytes": 32791774,
+    "dataset": "HIJJA",
+    "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+    "seeds": [
+      42,
+      123,
+      2026,
+      7
+    ],
+    "clean_rows": 12,
+    "stress_rows": 1008,
+    "checkpoint_files": 16,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "G_HSPAIN_FINAL_HIJJA_SHARD_2_of_2 (1).zip",
+    "sha256": "d6b285be9900e5c54a24500e3a8ab6b8c89df2d533dc3f6595a83510dd015b25",
+    "archive_bytes": 32820232,
+    "dataset": "HIJJA",
+    "protocol": "G_HSPAIN_FROZEN_8SEED_V1",
+    "seeds": [
+      999,
+      314,
+      777,
+      2024
+    ],
+    "clean_rows": 12,
+    "stress_rows": 1008,
+    "checkpoint_files": 16,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "results (13).zip",
+    "sha256": "8d95b68c9735472801feceea79a63ac3fa8963d48808184b904044770a9391e3",
+    "archive_bytes": 37837913,
+    "dataset": "AHCD",
+    "protocol": "separate corruption gate training; do not pool with canonical results",
+    "seeds": [
+      42,
+      123,
+      2026,
+      7,
+      999,
+      314,
+      777,
+      2024
+    ],
+    "checkpoint_files": 24,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "results (14).zip",
+    "sha256": "50bd5b89eae5a5b390d1c78b4df27b0e5d44818c0fa3e6eb6af8a6a3be2d8ab3",
+    "archive_bytes": 37870904,
+    "dataset": "HIJJA",
+    "protocol": "separate corruption gate training; do not pool with canonical results",
+    "seeds": [
+      42,
+      123,
+      2026,
+      7,
+      999,
+      314,
+      777,
+      2024
+    ],
+    "checkpoint_files": 24,
+    "zip_crc_verified": true
+  },
+  {
+    "archive": "results (17).zip",
+    "sha256": "712f9c55953952c9da21620983c2a3287828dfa3a77ac10fe38972bb14d8e5d6",
+    "archive_bytes": 37712027,
+    "dataset": "AHCD",
+    "protocol": "historical gate sensitivity; figure bytes match supplied revised manuscript source",
+    "source_protocol_manifest": {
+      "dataset": "AHCD",
+      "seeds": [
+        42,
+        123,
+        2026,
+        7,
+        999,
+        314,
+        777,
+        2024
+      ],
+      "benefit_weights": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "harm_weights": [
+        4.0,
+        8.0,
+        16.0
+      ],
+      "neutral_weights": [
+        0.125,
+        0.25,
+        0.5
+      ],
+      "thresholds": [
+        0.3,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.7
+      ],
+      "gate_fit_fraction_of_gate_holdout": 0.7,
+      "gate_split_seed": 260411,
+      "gate_training_epochs": 250,
+      "selection_rule": "maximize validation net correction rate; then benefit precision; then lower intervention rate; then proximity to reference configuration",
+      "max_validation_intervention_rate": 0.5,
+      "held_out_test_used_for_selection": false,
+      "test_evaluation": "performed only after configuration frozen per seed",
+      "note": "Run separately for AHCD and HIJJA. Do not retune based on frozen test results."
+    },
+    "checkpoint_files": 24,
+    "zip_crc_verified": true,
+    "manuscript_figure_hash_matches": 4
+  },
+  {
+    "archive": "results (18).zip",
+    "sha256": "d7606b849cdd064f9349524d16a6d930b777487d54901e0dfe5b4b442f2d25bb",
+    "archive_bytes": 37746798,
+    "dataset": "HIJJA",
+    "protocol": "historical gate sensitivity; figure bytes match supplied revised manuscript source",
+    "source_protocol_manifest": {
+      "dataset": "HIJJA",
+      "seeds": [
+        42,
+        123,
+        2026,
+        7,
+        999,
+        314,
+        777,
+        2024
+      ],
+      "benefit_weights": [
+        2.0,
+        4.0,
+        8.0
+      ],
+      "harm_weights": [
+        4.0,
+        8.0,
+        16.0
+      ],
+      "neutral_weights": [
+        0.125,
+        0.25,
+        0.5
+      ],
+      "thresholds": [
+        0.3,
+        0.4,
+        0.45,
+        0.5,
+        0.55,
+        0.6,
+        0.7
+      ],
+      "gate_fit_fraction_of_gate_holdout": 0.7,
+      "gate_split_seed": 260411,
+      "gate_training_epochs": 250,
+      "selection_rule": "maximize validation net correction rate; then benefit precision; then lower intervention rate; then proximity to reference configuration",
+      "max_validation_intervention_rate": 0.5,
+      "held_out_test_used_for_selection": false,
+      "test_evaluation": "performed only after configuration frozen per seed",
+      "note": "Run separately for AHCD and HIJJA. Do not retune based on frozen test results."
+    },
+    "checkpoint_files": 24,
+    "zip_crc_verified": true,
+    "manuscript_figure_hash_matches": 4
+  }
+]

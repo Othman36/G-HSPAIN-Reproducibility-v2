@@ -1,0 +1,6 @@
+outer_fold,objective,n_train_writers,train_missing_classes,n_validation_writers,validation_missing_classes,n_gate_holdout_writers,gate_holdout_missing_classes,n_test_writers,test_missing_classes
+1,0.0010353923585331923,45,0,10,0,10,0,17,0
+2,0.0010353923585331923,45,0,10,0,10,0,17,0
+3,0.0003882592158513757,46,0,10,0,10,0,16,0
+4,0.0003882592158513757,46,0,10,0,10,0,16,0
+5,0.0003882592158513757,46,0,10,0,10,0,16,0

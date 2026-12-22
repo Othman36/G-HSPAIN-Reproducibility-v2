@@ -1,0 +1,13 @@
+{
+  "data_source": "executed primary and same-endpoint secondary printed tables; primary display truncates p column; not raw per-seed endpoint file",
+  "mean_delta_displayed": 0.013348,
+  "bootstrap95_displayed": [
+    0.002158,
+    0.027582
+  ],
+  "p_exact": 0.125,
+  "n_nonzero": 5,
+  "min_possible_p": 0.0625,
+  "criterion": 0.05,
+  "confirmed": false
+}

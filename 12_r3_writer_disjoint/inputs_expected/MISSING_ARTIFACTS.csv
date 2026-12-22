@@ -1,0 +1,13 @@
+priority,artifact,reason,where_to_recover,required_for
+1,AHAWP_R3_FOLD_1.zip,original raw runs and declared artifacts,Kaggle executed Fold 1 output; use source metadata in 07,full replay
+1,AHAWP_R3_FOLD_2.zip,original raw runs and declared artifacts,Kaggle executed Fold 2 output; use source metadata in 07,full replay
+1,AHAWP_R3_FOLD_3.zip,original raw runs and declared artifacts,Kaggle executed Fold 3 output; use source metadata in 07,full replay
+1,AHAWP_R3_FOLD_4.zip,original raw runs and declared artifacts,Kaggle executed Fold 4 output; use source metadata in 07,full replay
+1,AHAWP_R3_FOLD_5.zip,original raw runs and declared artifacts,Kaggle executed Fold 5 output; use source metadata in 07,full replay
+1,AHAWP_R3_FINAL_aruer70f.zip,original saved sample-level OOF predictions and complete analysis outputs,Kaggle Notebook 07 published version 386153131,original analysis provenance
+1,AHAWP_R3_PRIMARY_6doush6w.zip,original 50000 bootstrap draws and exact primary metrics,Kaggle Notebook 08 output,original analysis provenance
+2,G_HSPAIN_HMBD_STREAMLINED_EXTERNAL_8SEED.zip,original per-seed and robustness endpoint files,Kaggle original HMBD external notebook output,complete historical evidence
+2,G_HSPAIN_DHAD_RETROSPECTIVE_REPAIR_8SEED.zip,original retrospective per-seed results,Kaggle original Dhad repair notebook output,complete historical evidence
+2,HSPAIN_DHAD_STATIC_REPLICATION_8SEED.zip,original Dhad motivation per-seed results,Kaggle original static Dhad notebook output,complete historical evidence
+2,AHCD HIJJA Dhad HMBD exact split manifests,original dataset snapshot and explicit split assignments,run the supplied split-export notebooks on the identical original dataset snapshots only,exact historical partitions
+3,stable published repository tag and access,local freeze does not establish public availability,author publishes after verifying complete files and terms,editorial requirement

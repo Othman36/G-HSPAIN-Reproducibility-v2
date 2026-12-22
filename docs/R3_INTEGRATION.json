@@ -1,0 +1,29 @@
+{
+  "base_snapshot": "G-HSPAIN-Reproducibility-v2-main (1).zip",
+  "base_archive_sha256": "d2d8a56395695e05df08052063b11343762a9aa1a4f297ff3d6d201c3e05514d",
+  "base_commit_from_zip_comment": "db8124b1b559baf6ab13d2605fc986f157c51a5d",
+  "base_files": 522,
+  "base_files_removed": 0,
+  "original_manifest_entries": 521,
+  "original_manifest_matches_initial": 469,
+  "original_figures_restored_exact_hash_and_identical_pixels": 50,
+  "original_csv_line_endings_restored": 2,
+  "original_manifest_verified_after_repairs": 521,
+  "r3_candidate_sha256": "d2fbb41736053ac938e5db24446d51b194c3540703b07700d5290030b8f904e0",
+  "r3_candidate_files": 382,
+  "r3_candidate_unchanged": true,
+  "documentation_changes": [
+    ".gitignore",
+    "CITATION.cff",
+    "README.md",
+    "REPRODUCIBILITY.md",
+    "docs/EXPERIMENT_MAP.md",
+    "docs/EXPERIMENT_STATUS.md",
+    "docs/KNOWN_DISCREPANCIES.md",
+    "docs/MANUSCRIPT_MAP.md",
+    "docs/UPLOAD_TO_GITHUB.md",
+    "docs/SHA256SUMS.txt"
+  ],
+  "new_model_training": false,
+  "remote_push_completed": false
+}

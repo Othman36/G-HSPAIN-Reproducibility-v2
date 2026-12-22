@@ -1,0 +1,2 @@
+Unnamed: 0,dataset,source_dataset,classes,total_selected,model_train,model_val,gate_holdout,test,external_test_frac,split_seed,split,writer_disjoint_claimed,test_used_for_training,class_subset_frozen_before_results,root
+0,HMBD-ISOLATED-28,HMBD v1,28,13533,8660,1083,1083,2707,0.2,42,fixed class-stratified image-level split,False,False,True,/kaggle/working/HMBD-v1/Dataset

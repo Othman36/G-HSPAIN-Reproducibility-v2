@@ -1,0 +1,4 @@
+variant,mean_auc_mean,mean_auc_sd,worst_auc_mean,worst_auc_sd
+G-HSPAIN,0.976496,0.007904,0.883811,0.048711
+LaplacianNorm-CNN,0.975728,0.007893,0.880886,0.047474
+Ungated residual proposal,0.978031,0.006966,0.88916,0.045759

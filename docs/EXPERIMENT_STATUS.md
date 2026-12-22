@@ -1,4 +1,4 @@
-# Experiment status in this repository snapshot
+# Historical experiment status (R2 snapshot), with R3 update
 
 | Experiment | Materials included | Result status in this package |
 |---|---|---|
@@ -15,3 +15,13 @@
 | Supplementary HMBD AugMix | Executed notebook, result tables | Complete; not reported in the manuscript |
 
 For AHAWP-Regular18, the fold notebooks are set to `SEEDS = [42]` by default for a smoke test. After the smoke test passes, change to `SEEDS = ALL_SEEDS.copy()` and complete all eight seeds in each of the five folds. The final aggregation notebook is expected to reject incomplete run sets.
+
+## R3 update
+
+| Experiment | Materials included | Current status |
+|---|---|---|
+| AHAWP-Regular18 (revised) | Folder 12, executed notebooks 01–05 and 07/08, frozen writer/image manifests, per-seed displayed tables, statistical and integrity scripts | 40/40 reported runs, independent manifest/image hash checks; original raw archives and exact replay pending |
+| HMBD | Existing display-derived files, original notebook, primary audit in folder 12 | Unchanged predeclared p = 0.125; statistically inconclusive; raw seed endpoint/stress archives pending |
+| Historical Dhad | Existing display-derived exports and notebooks, additional tables in folder 12 | Retrospective; original raw archives not yet recovered |
+
+The smoke-test instructions above describe folder 06 only. They are not required to recover the completed R3 evidence. See folder 12. The R2 table/complexity discrepancies are documented historically; see R3 follow-up in `KNOWN_DISCREPANCIES.md`.

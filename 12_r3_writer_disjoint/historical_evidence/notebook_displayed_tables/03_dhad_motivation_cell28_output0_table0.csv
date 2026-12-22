@@ -1,0 +1,7 @@
+Unnamed: 0,endpoint,source_column,direction_preferred,mean_delta_HSPAIN_minus_Lap,median_delta,wins_positive,losses_negative,ties,bootstrap95_lo,bootstrap95_hi,p_two_sided_exact_unadjusted_secondary
+0,clean_macro_f1,macro_f1,higher,0.009822,0.007165,7,1,0,0.004318,0.015526,0.023438
+1,mean_retention_auc,mean_retention_auc,higher,-0.026975,-0.027405,0,8,0,-0.032615,-0.021736,0.007812
+2,worst_retention_at_max,worst_retention_at_max,higher,-0.396475,-0.377458,0,8,0,-0.473358,-0.325055,0.007812
+3,mean_flip_auc,mean_flip_auc,lower,0.031775,0.030964,8,0,0,0.026407,0.037679,0.007812
+4,mean_js_auc,mean_js_auc,lower,0.017996,0.01656,8,0,0,0.014838,0.02166,0.007812
+5,mean_p10_class_retention_auc,mean_p10_class_retention_auc,higher,-0.049041,-0.049757,0,8,0,-0.059019,-0.039305,0.007812

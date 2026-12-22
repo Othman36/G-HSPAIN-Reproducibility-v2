@@ -1,0 +1,61 @@
+{
+  "status": "PASS_AVAILABLE_EVIDENCE_ONLY",
+  "no_training": true,
+  "unique_images": 14740,
+  "writers": 82,
+  "forms": 18,
+  "writer_assignment_rows": 410,
+  "source_images_bytes_verified": 14740,
+  "source_archive_sha256": "077e9b85c70a8b713a9145b1ae05024723b7f435a1fb497b43c0744c02636068",
+  "writer_overlap_within_each_fold": 0,
+  "each_writer_tested_once": true,
+  "displayed_run_coverage": 40,
+  "displayed_gate_source_overlap": 0,
+  "reported_numerical_discrete_passes": 40,
+  "reported_max_deviations": {
+    "logit_max_dev": 0.000455,
+    "prob_max_dev": 5.6e-05,
+    "gate_score_max_dev": 8.4e-05
+  },
+  "clean": {
+    "n_examples": 117920,
+    "accepted": 318,
+    "beneficial_corrections": 73,
+    "harmful_interventions": 40,
+    "neutral_accepted": 205,
+    "net_corrections": 33,
+    "possible_benefits": 683,
+    "changed_prediction": 154
+  },
+  "corrupted_views": {
+    "n_examples": 6131840,
+    "accepted": 46512,
+    "beneficial_corrections": 12337,
+    "harmful_interventions": 3812,
+    "neutral_accepted": 30363,
+    "net_corrections": 8525,
+    "possible_benefits": 61273,
+    "changed_prediction": 22423
+  },
+  "checked_holm_from_rounded_displays": true,
+  "executed_primary_output_not_recomputed": {
+    "endpoint": "mean of eight seed-specific pooled OOF macro-F1 differences",
+    "delta": 0.00027742271641881255,
+    "writer_cluster_ci95": [
+      0.0001079185461020482,
+      0.0004495361455221791
+    ],
+    "n_writers": 82,
+    "n_seeds": 8,
+    "bootstrap_draws": 50000,
+    "condition": "fixed fitted models; does not include repeated training or fold dependence uncertainty",
+    "seed_signed_rank_descriptive_p": 0.15625,
+    "wins": 5,
+    "losses": 1,
+    "ties": 2,
+    "confirmatory_superiority_claim": false
+  },
+  "raw_fold_artifacts_reverified_here": false,
+  "bootstrap_draws_recomputed_here": false,
+  "scope": "Manifest and table consistency, image-byte verification if supplied; not checkpoint or prediction replay."
+}

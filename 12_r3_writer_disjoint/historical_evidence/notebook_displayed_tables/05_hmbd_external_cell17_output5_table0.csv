@@ -1,0 +1,9 @@
+Unnamed: 0,family,comparison,mean_retention_auc_delta,median_delta,wins,losses,ties,p_two_sided_exact_secondary
+0,clipped_planar,G-HSPAIN - LaplacianNorm-CNN,-0.000181,-0.000171,1,4,3,0.625
+1,gamma_bright,G-HSPAIN - LaplacianNorm-CNN,-8.7e-05,0.0,3,2,3,1.0
+2,gamma_dark,G-HSPAIN - LaplacianNorm-CNN,0.000306,0.0,2,3,3,0.8125
+3,multiplicative_field,G-HSPAIN - LaplacianNorm-CNN,2.4e-05,0.0,3,2,3,1.0
+4,noise,G-HSPAIN - LaplacianNorm-CNN,0.013184,0.004315,4,1,3,0.125
+5,piecewise_planar,G-HSPAIN - LaplacianNorm-CNN,0.00085,0.000283,4,1,3,0.3125
+6,quadratic_field,G-HSPAIN - LaplacianNorm-CNN,0.000836,0.0,3,2,3,0.4375
+7,vignette,G-HSPAIN - LaplacianNorm-CNN,0.008106,0.0,3,2,3,0.3125
