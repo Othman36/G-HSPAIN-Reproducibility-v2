@@ -2,7 +2,9 @@
 
 Reproducibility materials for **G-HSPAIN**, a protected selective-intervention framework for Arabic handwritten character recognition under photometric and planar variation.
 
-**R5 local review candidate: v3.0.0-rc3** (not a verified published tag). See the [R5 availability and verification record](docs/R5_AVAILABILITY.md), [current manuscript evidence map](docs/R5_MANUSCRIPT_MAP.md) and [Windows CMD publishing instructions](docs/R5_PUBLISH_WINDOWS.md). The R3 rc2 evidence is preserved below; the table and section numbers in the historical map are not current R5 numbers. No experimental values or source notebooks were changed.
+**R5 public reproducibility snapshot: [v3.0.0-rc3](https://github.com/Othman36/G-HSPAIN-Reproducibility-v2/tree/v3.0.0-rc3)**, accessible without signing in as verified on 25 December 2026. Exact tagged commit: [`ba0f5900d589213900dbdd3ab67bdff2f4cc82aa`](https://github.com/Othman36/G-HSPAIN-Reproducibility-v2/commit/ba0f5900d589213900dbdd3ab67bdff2f4cc82aa).
+
+This post-publication documentation update records the public tag without changing the tagged snapshot. See the [R5 availability and verification record](docs/R5_AVAILABILITY.md), [current manuscript evidence map](docs/R5_MANUSCRIPT_MAP.md), and [historical Windows CMD publishing instructions](docs/R5_PUBLISH_WINDOWS.md). The R3 rc2 evidence is preserved below; the table and section numbers in the historical map are not current R5 numbers. No experimental values or source notebooks were changed.
 
 **Historical R3 release candidate: v3.0.0-rc2.** The R3 additions are in [12_r3_writer_disjoint/](12_r3_writer_disjoint/README.md). See [R3 integration and integrity report](docs/R3_INTEGRATION.md). This candidate is not a claim that every original raw result archive is available.
 
@@ -28,7 +30,7 @@ This repository groups the experiments by their evidential role. It contains sou
 | `LICENSE` | Repository software license | Code licensing | — |
 | `CITATION.cff` | Citation metadata | Software citation | — |
 
-A table-by-table and figure-by-figure map is in `docs/MANUSCRIPT_MAP.md`. Open issues between the repository and the manuscript are listed in `docs/KNOWN_DISCREPANCIES.md`.
+The historical table-by-table and figure-by-figure map is in `docs/MANUSCRIPT_MAP.md`; use `docs/R5_MANUSCRIPT_MAP.md` for the revised manuscript. Open issues between the repository and the manuscript are listed in `docs/KNOWN_DISCREPANCIES.md`.
 
 ## Checkpoints
 
@@ -45,7 +47,7 @@ Trained checkpoints are not stored in Git. The previous release inventory lists 
 
 The revised protocol `R3-grouped-v1` has five outer writer-disjoint folds and eight seeds (40 fold-seed evaluations). All 14,740 source-image hashes and the 82 writer assignments were checked; the executed Notebook 07 reports 40 complete runs and verified out-of-fold alignment. Executed Notebook 08 reports the predeclared 50,000-draw writer-cluster bootstrap conditional on the fitted models. The 18 observed forms are a separate classification task, not equivalent to a 28-class canonical dataset. The primary improvement is descriptive, not a confirmatory superiority claim.
 
-[Folder 12](12_r3_writer_disjoint/README.md) contains the executed notebooks, frozen writer/image manifests, recorded per-seed and corruption results, analysis scripts and audit receipts. The 40 original raw fold result files and the original 07/08 output archives still need to be recovered for a full independent replay from saved predictions; historical raw Dhad/HMBD outputs and exact historical split exports also remain outstanding. The evidence is recorded and verifiable to the stated scope, not a complete public release.
+[Folder 12](12_r3_writer_disjoint/README.md) contains the executed notebooks, frozen writer/image manifests, recorded per-seed and corruption results, analysis scripts and audit receipts. The 40 original raw fold result files and the original 07/08 output archives still need to be recovered for a full independent replay from saved predictions; historical raw Dhad/HMBD outputs and exact historical split exports also remain outstanding. The evidence is recorded and verifiable to the stated scope, not a complete archive of all original experimental artifacts.
 
 The earlier folder 06 is retained unchanged for provenance. Do not substitute its runs or the separate 65-form AHAWP experiment for the revised R3 runs. No images or new checkpoints are redistributed here.
 
@@ -101,4 +103,4 @@ python scripts/verify_checksums.py
 
 ## Scope of this release
 
-This is a checksum-frozen R3 release candidate for code, protocols, manifests and available experimental evidence. It is not a guarantee that every experiment has been rerun from a clean environment, nor that all generated run outputs are already included. Check the status statements above and the individual notebook manifests before making claims about completion.
+The public R5 tagged snapshot is the checksum-frozen package of code, protocols, manifests and available experimental evidence. The local candidate passed verification of 936 manifest-listed files before publication; a fresh checkout of the published commit should be checked with the commands above. It is not a guarantee that every experiment has been rerun from a clean environment, nor that all generated run outputs are already included. Check the status statements above and the individual notebook manifests before making claims about completion.

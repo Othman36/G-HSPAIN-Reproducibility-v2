@@ -1,9 +1,9 @@
-# R5 local review candidate — v3.0.0-rc3
+# R5 public reproducibility snapshot — v3.0.0-rc3
 
 Manuscript BJML-2026-0113.R5, editorial comment 3 (24 December 2026).
-This version is a local checksum-frozen candidate derived from the audited R3
-v3.0.0-rc2 package, not a statement that R4 or R5 is published on GitHub.
-It supersedes rc2 for review documentation only. No models were trained or
+The checksum-frozen R5 candidate was derived from the audited R3
+v3.0.0-rc2 package and is now available under the public tag v3.0.0-rc3.
+The tag supersedes rc2 for review documentation only. No models were trained or
 evaluated again and no scientific outputs were modified.
 
 ## Included and verified scope
@@ -38,11 +38,20 @@ its digest before sharing it; it is not embedded in this candidate.
 
 ## Repository and access
 
-Designated URL: https://github.com/Othman36/G-HSPAIN-Reproducibility-v2
-The URL returned HTTP 404 in an unauthenticated browser check on 24 December
-2026. This does not establish whether the repository exists or is private.
-Neither an R4 tag/commit nor reviewer access to a published R5 tag was verified.
-Use docs/R5_PUBLISH_WINDOWS.md to publish a new exact tag and record the actual
-remote commit. Verify editorial access independently and supply missing
-original exports if available. Do not describe this candidate as a complete
-published repository or invent a commit identifier.
+Repository: https://github.com/Othman36/G-HSPAIN-Reproducibility-v2
+Public tag: https://github.com/Othman36/G-HSPAIN-Reproducibility-v2/tree/v3.0.0-rc3
+Exact immutable commit reference: https://github.com/Othman36/G-HSPAIN-Reproducibility-v2/commit/ba0f5900d589213900dbdd3ab67bdff2f4cc82aa
+
+On 25 December 2026 the tag and repository tree were accessible without
+GitHub authentication. The tagged commit and the presence of the R5
+documentation and writer-disjoint experiment folder were verified.
+The local package passed all 936 file-manifest checks before publication;
+the full remote checkout has not yet been independently rehashed. Users
+can verify the public checkout with scripts/verify_checksums.py.
+
+The earlier 24 December access failure was superseded by this verification.
+The exact historical R4 tag/commit has not been independently identified.
+The outstanding original raw artifacts listed above remain outstanding.
+This update is documentation-only and must not move or overwrite the
+existing v3.0.0-rc3 tag. It does not establish complete original raw-data
+availability or full independent replay.
