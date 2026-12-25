@@ -28,3 +28,5 @@ Dataset images are intentionally excluded from this repository. Obtain each data
 ## R3 verification without training
 
 Start with [the R3 candidate](12_r3_writer_disjoint/README.md). The executed notebook reports all 40 runs; the independent audit verifies 14,740 image hashes and 82 writer assignments. A full saved-result replay is available once the original Kaggle outputs are recovered. Earlier Regular18 notebooks remain historical. HMBD remains statistically inconclusive at p=0.125.
+
+RC2 adds exact original stdout records, 80 logged synthetic audits, 40 original run-hash prefixes, and all 73,700 image-fold assignments. See [audit](docs/R3_RC2_AUDIT.md).

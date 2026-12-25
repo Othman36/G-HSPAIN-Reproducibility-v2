@@ -1,0 +1,17 @@
+{
+  "endpoint": "mean of eight seed-specific pooled OOF macro-F1 differences",
+  "delta": 0.00027742271641881255,
+  "writer_cluster_ci95": [
+    0.0001079185461020482,
+    0.0004495361455221791
+  ],
+  "n_writers": 82,
+  "n_seeds": 8,
+  "bootstrap_draws": 50000,
+  "condition": "fixed fitted models; does not include repeated training or fold dependence uncertainty",
+  "seed_signed_rank_descriptive_p": 0.15625,
+  "wins": 5,
+  "losses": 1,
+  "ties": 2,
+  "confirmatory_superiority_claim": false
+}

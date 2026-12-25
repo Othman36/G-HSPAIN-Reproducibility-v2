@@ -20,7 +20,7 @@ git push origin HEAD
 
 Review staged changes before committing; do not force push. Use a separate
 branch/pull request if main is protected. Publish a pre-release tag
-`v3.0.0-rc1` only after verifying the pushed commit and reviewer access.
+`v3.0.0-rc2` only after verifying the pushed commit and reviewer access.
 The existing v2 release-asset inventory is retained in
 `docs/RELEASE_ASSETS_SHA256.csv`.
 

@@ -1,5 +1,5 @@
 {
-  "version": "v3.0.0-rc1",
+  "version": "v3.0.0-rc2",
   "status": "frozen_local_candidate_not_complete_public_release",
   "scientific_protocol": "R3-grouped-v1",
   "new_model_training": false,
@@ -23,5 +23,16 @@
   "canonical_4032_stress_records_match": true,
   "sensitivity_8_figures_match": true,
   "empty_input_replay_fail_closed_tested": true,
-  "corruption_raw_tables_rechecked": true
+  "corruption_raw_tables_rechecked": true,
+  "full_precision_stdout_runs_recovered": 40,
+  "original_synthetic_dtype_checks_extracted": 80,
+  "original_run_json_sha256_prefixes_extracted": 40,
+  "original_run_hash_prefix_hex_digits": 46,
+  "image_fold_membership_rows_exported": 73700,
+  "source_implementation_audit_passed": true,
+  "source_configs_reconstructed_not_runtime_exports": true,
+  "extraction_reproduced_byte_for_byte": true,
+  "collector_safety_tests_passed": true,
+  "raw_archive_recovery_completed": false,
+  "remote_repository_verification": "Public URL could not be accessed by available verification tool; access and release remain unverified."
 }

@@ -18,3 +18,5 @@ kaggle.json
 # Keep the two small protocol archives in the checksum-frozen R3 evidence.
 !/12_r3_writer_disjoint/writer_disjoint/executed/AHAWP_R3_protocol.zip
 !/12_r3_writer_disjoint/historical_evidence/reproducibility/original_repository/06_ahawp_regular18/AHAWP_REGULAR18_AUDIT_PACKAGE.zip
+
+!/06_ahawp_regular18/AHAWP_REGULAR18_AUDIT_PACKAGE.zip

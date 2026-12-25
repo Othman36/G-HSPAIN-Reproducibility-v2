@@ -3,7 +3,7 @@ title: "G-HSPAIN Reproducibility Package"
 message: "If you use this repository, please cite the accompanying G-HSPAIN manuscript."
 type: software
 license: MIT
-version: 3.0.0-rc1
+version: 3.0.0-rc3
 authors:
   - family-names: "Farhaoui"
     given-names: "Othmane"

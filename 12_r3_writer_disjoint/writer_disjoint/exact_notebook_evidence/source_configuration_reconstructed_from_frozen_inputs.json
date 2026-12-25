@@ -1,0 +1,66 @@
+{
+  "scope": "Reconstructed from literal source constants and supplied frozen protocol ZIP; not a recovered runtime manifest.",
+  "revision": "R3-grouped-v1",
+  "seeds": [
+    42,
+    123,
+    2026,
+    7,
+    999,
+    314,
+    777,
+    2024
+  ],
+  "config": {
+    "IMG_SIZE": 64,
+    "RESIZE_MAX": 56,
+    "BATCH_SIZE": 96,
+    "EVAL_BATCH_SIZE": 192,
+    "NUM_WORKERS": 2,
+    "EPOCHS": 45,
+    "PATIENCE": 8,
+    "LR": 0.0003,
+    "WEIGHT_DECAY": 0.0001,
+    "FOCAL_GAMMA": 1.5,
+    "LABEL_SMOOTH": 0.03,
+    "GRAD_CLIP": 5.0,
+    "PROPOSAL_WIDTH": 24,
+    "PROPOSAL_LR": 0.0003,
+    "PROPOSAL_EPOCHS": 35,
+    "PROPOSAL_PATIENCE": 7,
+    "GATE_HIDDEN": 16,
+    "GATE_LR": 0.002,
+    "GATE_EPOCHS": 250,
+    "GATE_TAU": 0.5,
+    "GATE_BENEFIT_WEIGHT": 4.0,
+    "GATE_HARM_WEIGHT": 8.0,
+    "GATE_NEUTRAL_WEIGHT": 0.25,
+    "PF_KERNELS": [
+      3,
+      5,
+      7
+    ],
+    "STATS_PER_K": 4,
+    "ALPHA_MIN": 0.05,
+    "ALPHA_MAX": 0.5,
+    "ALPHA_INIT": 0.15,
+    "SEVERITY_LEVELS": [
+      0.25,
+      0.5,
+      0.75,
+      1.0
+    ],
+    "FIELD_SEED": 260904,
+    "N_FIELD_DRAWS": 2,
+    "NOISE_DRAWS": 2
+  },
+  "manifest_hashes": {
+    "ahawp_regular18_fold_diagnostics.csv": "c151ea7cb339b2ba3e91ca0d1b3bbc0338a4c28592f0cb4fdd89122657f67ed6",
+    "ahawp_regular18_image_manifest.csv": "764df4da4da6690d64a3f43d5c6010fb98b7252fefc4f23d91b9ac808e4260d2",
+    "ahawp_regular18_outer_writer_folds.csv": "41cec2b01c68608776ce17986f4b6e4517eda2c90b2a2998137e111dcf5db190",
+    "ahawp_regular18_writer_partition_manifest.csv": "2d324d888f5cad244f5c721199b17e80f04e52befafe2c4c61d705875bb64722",
+    "image_sha256.csv": "f99112cb21d7e6a054fb49076eb08cd3169e5a25a235a44777ae96c706d6c500",
+    "verified_partition_counts.csv": "21af92ee3f2cbce739e0a105ec687cceb46bd8c6b521f82976281423185a8927"
+  },
+  "expected_config_hash_if_same_input_bytes": "76af3a07fd74de80ef520c59aca7ee7feb6eb2e53e8c9796ae53b4a79818374f"
+}

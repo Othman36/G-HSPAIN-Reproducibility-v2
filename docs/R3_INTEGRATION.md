@@ -10,3 +10,6 @@
 - The R3 package contains 40 recorded fold-seed results and the independent source-image/partition audit; the original fold/07/08 result archives and full independent replay are outstanding. It is not a final stable public release. See folder 12's documentation and missing-artifact inventory.
 
 Run `python scripts/verify_checksums.py` and `python 12_r3_writer_disjoint/analysis/verify_package.py` from the repository root. Retrieve existing Kaggle outputs; do not rerun experiments merely to complete the repository.
+
+## RC2 follow-up
+See [R3 RC2 audit](R3_RC2_AUDIT.md) for exact stdout recovery, original hash prefixes, image-level memberships and no-training collection safeguards. The historical rc1 integration record above is retained.

@@ -2,7 +2,9 @@
 
 Reproducibility materials for **G-HSPAIN**, a protected selective-intervention framework for Arabic handwritten character recognition under photometric and planar variation.
 
-**R3 release candidate: v3.0.0-rc1.** The R3 additions are in [12_r3_writer_disjoint/](12_r3_writer_disjoint/README.md). See [R3 integration and integrity report](docs/R3_INTEGRATION.md). This candidate is not a claim that every original raw result archive is available.
+**R5 local review candidate: v3.0.0-rc3** (not a verified published tag). See the [R5 availability and verification record](docs/R5_AVAILABILITY.md), [current manuscript evidence map](docs/R5_MANUSCRIPT_MAP.md) and [Windows CMD publishing instructions](docs/R5_PUBLISH_WINDOWS.md). The R3 rc2 evidence is preserved below; the table and section numbers in the historical map are not current R5 numbers. No experimental values or source notebooks were changed.
+
+**Historical R3 release candidate: v3.0.0-rc2.** The R3 additions are in [12_r3_writer_disjoint/](12_r3_writer_disjoint/README.md). See [R3 integration and integrity report](docs/R3_INTEGRATION.md). This candidate is not a claim that every original raw result archive is available.
 
 This repository groups the experiments by their evidential role. It contains source notebooks, frozen experiment settings, task manifests where applicable, and documentation. Dataset images are **not redistributed** here; obtain them from their original providers and comply with their terms.
 

@@ -1,0 +1,92 @@
+{
+  "scope": "Printed original notebook results and static source checks; no new inference/training, no recovered raw run JSON, predictions or bootstrap draws.",
+  "exact_stdout_run_records": 40,
+  "notebook07_display_crosschecked": true,
+  "original_run_hash_prefixes": 40,
+  "prefix_hex_length": 46,
+  "image_role_rows": 73700,
+  "source_model_code_equal_across_folds": true,
+  "assumptions": {
+    "valid_stencils_and_post_normalization_padding": true,
+    "homogeneous_scale_and_zero_guards": true,
+    "positive_fixed_residual_and_exact_fallback": true,
+    "gate_depends_on_invariant_outputs": true,
+    "anchor_frozen_during_proposal": true,
+    "grouped_gate_calibration_and_optimizer": true,
+    "certification_and_deterministic_eval": true,
+    "unclipped_transform_and_original_dyadic_check": true
+  },
+  "source_notebooks": {
+    "2": {
+      "notebook": "ahawp-regular18-revised-writer-disjoint-fold-2.ipynb",
+      "notebook_sha256": "3747d4ac194124b18fb7681b10df566521b5567e7bc5e0d2e945ad27b776cb25",
+      "stdout_sha256": "1e3b4c6fe9f33ac98ef1d172a687521a7baaf4a6b946df2694ba2aa17fd01e9e"
+    },
+    "3": {
+      "notebook": "ahawp-regular18-revised-writer-disjoint-fold-3.ipynb",
+      "notebook_sha256": "1372a7a51947b2d50a542251b0b5e5de9e2a397752df55b5fa9f83bc37d9d8bf",
+      "stdout_sha256": "bff570adb551ec51766224146e8a6ddcc35a91f0a7f86f4422a9b407d356358c"
+    },
+    "4": {
+      "notebook": "ahawp-regular18-revised-writer-disjoint-fold-4 (1).ipynb",
+      "notebook_sha256": "191e4a126d0945e02608ee441dc7058243ae2d1ccf697d0caa56c15bb9da438c",
+      "stdout_sha256": "f25e6fcbfd89cc41b7df937a5e8a8a7e8c1973061179bd9395ca97adce81ced6"
+    },
+    "5": {
+      "notebook": "ahawp-regular18-revised-writer-disjoint-fold-5 (1).ipynb",
+      "notebook_sha256": "ddc8054a728ef5592de51938c2925af6fc5fa4b521944e81892683bd6c31e3af",
+      "stdout_sha256": "2a2e0d36f5536f387a889296f6f21462cb207833e8dadfe3df912baee0708527"
+    },
+    "1": {
+      "notebook": "ahawp-regular18-revised-writer-fold-1 (1).ipynb",
+      "notebook_sha256": "7a139d47a71c1ab9117e91078ac6435b9baa5077c6695cb27563f8b59f575e9f",
+      "stdout_sha256": "d659fd35aa32b22e64a9b2f00fd3ccc7790148d5885b0814056cf8e119953415"
+    }
+  },
+  "common_code_cell_sha256": {
+    "2": "ba0dba0ebb092ae4392a4dca7a0b258db1cef6c973b596d2e5bc2d72f229e97e",
+    "3": "2865fa1e4a8ea729725bcccf7182e0caef49bb13d6cb87320fa0389acb500612",
+    "4": "efe4a8fa9ddd1847e374ef11d90591c9328b18639d1331a0483d7533a4d6c666",
+    "5": "2ee8ae5cee9dad4eaf8006824138fa55cf61c2948fabd210eebfbc3f9e5f84c0",
+    "6": "c3c520573829a58df693e67b1d16042289206bf5f540527e12693fd7a2fd900a",
+    "7": "638eff530d5351c5a9e5a9bc42f9b967b711f4eb6ca4558f03607293e1a26c05",
+    "8": "650444d393c5a5a4131079c102e3f744a01984adfa0e7218fc5f6000670e585d",
+    "9": "4bfe673bb5ebe8b4bb7fdf31cbf4da3d4e3470cd4623f2cd5c65929fba0d98fd"
+  },
+  "original_discrete_audit_passes": 40,
+  "original_test_numerical_maxima": {
+    "logit_max_dev": 0.00045490264892578125,
+    "prob_max_dev": 5.5849552154541016e-05,
+    "gate_score_max_dev": 8.442997932434082e-05
+  },
+  "original_synthetic_dtype_checks": 80,
+  "synthetic_maxima": {
+    "torch.float32": {
+      "lap_max_abs_deviation": 0.0,
+      "proposal_front_max_abs_deviation": 2.384185791015625e-07,
+      "reliability_max_abs_deviation": 2.9802322387695312e-08
+    },
+    "torch.float64": {
+      "lap_max_abs_deviation": 0.0,
+      "proposal_front_max_abs_deviation": 4.440892098500626e-16,
+      "reliability_max_abs_deviation": 5.551115123125783e-17
+    }
+  },
+  "exact_primary_printed": {
+    "endpoint": "mean of eight seed-specific pooled OOF macro-F1 differences",
+    "delta": 0.00027742271641881255,
+    "writer_cluster_ci95": [
+      0.0001079185461020482,
+      0.0004495361455221791
+    ],
+    "n_writers": 82,
+    "n_seeds": 8,
+    "bootstrap_draws": 50000,
+    "condition": "fixed fitted models; does not include repeated training or fold dependence uncertainty",
+    "seed_signed_rank_descriptive_p": 0.15625,
+    "wins": 5,
+    "losses": 1,
+    "ties": 2,
+    "confirmatory_superiority_claim": false
+  }
+}
