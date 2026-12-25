@@ -11,7 +11,7 @@ Do not expose credentials or dataset images. A 404 is not proof of deletion.
    separate empty path; do not run git pull in the extracted ZIP.
 
 ```cmd
-set "SOURCE=C:\Users\Galaxy\Desktop\G-HSPAIN-Reproducibility-v3.0.0-rc3"
+set "SOURCE=G-HSPAIN-Reproducibility-v3.0.0-rc3"
 set "REMOTE=https://github.com/Othman36/G-HSPAIN-Reproducibility-v2.git"
 cd /d "%USERPROFILE%\Desktop"
 git clone -c core.autocrlf=false "%REMOTE%" GHSPAIN_R5
